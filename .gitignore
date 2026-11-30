@@ -1,0 +1,88 @@
+# Credenciais e dados locais
+api_key.txt
+.ftp_password
+.pasv_ip
+firebase_client/
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+
+# Cadastros e estado específicos deste servidor
+FTP/cameras.json
+FTP/pending.json
+RTMP/cameras.json
+limites.json
+limpeza_autorizacoes.json
+RTMP/modules/espaco_limites.json
+
+# Bancos e estado de execução
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.pid
+
+# Logs
+*.log
+*.log.*
+Log Cameras/
+
+# Python e ambientes
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dependências JavaScript
+node_modules/
+
+# Vídeos, imagens de diagnóstico e temporários
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.dav
+*.264
+*.h264
+*_temporario.*
+debug_frames/
+yolo_frames/
+snapshots/
+**/logs/
+*.csv
+*.out
+*.tmp.*
+runtime_cameras.tsv
+mediamtx_4_cameras_local.m3u
+motor nvidia/_arquivo/
+motor nvidia/all_cameras_test/
+motor nvidia/deepstream_test/
+motor nvidia/final_test/
+motor nvidia/deepstream_test/eventos_kitti/
+motor nvidia/final_test/events/
+motor nvidia/all_cameras_test/events/
+
+# Modelos e artefatos gerados/compilados
+*.engine
+*.plan
+*.onnx
+*.pt
+*.so
+RTMP/plano_b/camera_worker/camera_worker
+
+# Arquivos do editor e sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.env
+*.pfx
+*.pem
+privado/
+dados/
+state/
+api_key.txt
+__pycache__/

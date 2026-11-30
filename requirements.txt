@@ -1,0 +1,24 @@
+# Servidor Final — dependências unificadas (FTP + RTMP + Dashboard)
+
+# Interface gráfica (janela de status)
+PyQt6>=6.4.0
+
+# Servidor FTP
+pyftpdlib>=1.5.9
+
+# Dashboard web
+Flask>=3.0.0
+
+# Sistema / monitoramento
+psutil>=5.9.0
+
+# Visão computacional e IA (motor RTMP)
+opencv-python>=4.8.0
+numpy>=1.24.0
+ultralytics>=8.0.0
+
+# Requisições HTTP (radar de câmeras MediaMTX)
+requests>=2.31.0
+
+# CORS para API externa (Firebase / apps mobile)
+flask-cors>=4.0.0
